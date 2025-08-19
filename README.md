@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi! I'm Eduardo Garcia Romera
 
-<!--
-**EduGar130/EduGar130** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer passionate about building reliable, scalable, and user-centric web applications.  
+I thrive in fullstack development, from designing efficient backends to creating seamless user interfaces that feel natural.  
 
-Here are some ideas to get you started:
+I hold a **Bachelor’s Degree in Computer Science from UNED (2020–2025)** and currently work at **Minsait**, where I develop solutions for the education sector.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+- Computer Science graduate with strong foundations in software engineering.  
+- Fullstack Developer at Minsait, contributing to large-scale projects.  
+- Enthusiastic about clean code, software architecture, and usability.  
+- Always learning, always refining my craft.  
+
+---
+
+## Tech Stack
+**Backend:** Java, Spring Boot, Hibernate  
+**Frontend:** Angular, PrimeNG  
+**Databases:** PostgreSQL, Oracle SQL  
+**Tools & Platforms:** Git, Docker, Jira  
+**Others:** JWT, Swagger, REST APIs  
+
+---
+
+## Featured Projects
+- [Inventory Manager](https://github.com/edugar130/TFG-LSI)  
+  Fullstack web application for inventory management. Built with **Angular**, **Spring Boot**, and **PostgreSQL**, deployed with **Docker** and **Railway**.  
+
+
+---
